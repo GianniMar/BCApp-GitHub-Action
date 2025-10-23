@@ -1,0 +1,16 @@
+{
+    "CRS.ObjectNamePrefix":"NDM",
+    "CRS.FileNamePattern":"<ObjectNameShort>.<ObjectTypeShort><ObjectId>.al",
+    "CRS.ExtensionObjectNamePattern":"<Prefix><ObjectId><BaseNameShort>Ext",
+    "CRS.FileNamePatternExtensions":"<Prefix><BaseNameShort>.<ObjectTypeShort><BaseId>-Ext<ObjectId>.al",
+    "editor.suggestSelection":"first",
+    "git.showPushSuccessNotification":true,
+    "al.enableCodeAnalysis":false,
+    "al.enableCodeActions":true,
+    "editor.codeLens": false,
+    "al.packageCachePath": ".alpackage",
+    "al.assemblyProbingPaths": [
+        "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319",
+        "C:\\Program Files\\Microsoft Dynamics 365 Business Central\\210\\Service\\Add-ins"
+    ]
+} 
